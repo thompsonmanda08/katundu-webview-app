@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Prevent unwanted scrolling */
+  -webkit-touch-callout: none; /* Disable text selection on long press */
+  -webkit-user-select: none; /* Disable text selection */
+  -ms-user-select: none;
+  user-select: none;
+  overscroll-behavior: none; /* Prevent Overscroll (Elastic Scrolling) */
+  touch-action: manipulation;
+}
